@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">Plan · Focus · Complete</p>
+      <h1>Study Planner</h1>
+      <p>Add study tasks, mark them complete and track your progress.</p>
+    </header>
+
+    <form id="task-form">
+      <label>
+        Task
+        <input id="task-title" type="text" placeholder="Example: Revise Java OOP" required maxlength="80" />
+      </label>
+      <label>
+        Subject
+        <select id="task-subject">
+          <option>Java</option>
+          <option>Web Development</option>
+          <option>Database</option>
+          <option>Data Structures</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="summary" aria-label="Progress summary">
+      <div>
+        <strong id="progress-text">0 of 0 tasks completed</strong>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+      </div>
+      <select id="filter" aria-label="Filter tasks">
+        <option value="all">All tasks</option>
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+    </section>
+
+    <ul id="task-list"></ul>
+    <p id="empty-message">No tasks yet. Add your first study task above.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
